@@ -6,3 +6,4 @@ dist
 *.tsbuildinfo
 client/src/*.js
 shared/*.js
+client/.vite
